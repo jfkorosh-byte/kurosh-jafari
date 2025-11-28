@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html style="background-color: blue;" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>porojeh mashin hesab</title>
+</head>
+<body>
+<center>
+    <p>کوروش  جعفری</p>
+    <input type="number" id="num1" placeholder="عدداول">
+    <br>
+    <br>
+        <input type="number" id="num2" placeholder="عدد دوم"> 
+ <br> 
+ <br> 
+ <button onclick="multy()">ضرب</button>    
+ <button onclick="divi()">تقسیم</button>    
+ <button onclick="add()">جمع</button>    
+ <button onclick="sub()">تفریق</button>    
+ <button onclick="avg()">میانگین</button>    
+ <br> 
+ <br> 
+ <input type="number"id="result" placeholder="نتیجه" readonly> 
+</body> 
+<script> 
+function multy() { 
+        var a = Number(document.getElementById("num1").value); 
+        var b = Number(document.getElementById("num2").value); 
+        document.getElementById("result").value = a * b; 
+    } 
+    function divi() { 
+        var a = Number(document.getElementById("num1").value); 
+        var b = Number(document.getElementById("num2").value); 
+        document.getElementById("result").value = a/b; 
+ 
+    } 
+    function sub() { 
+         var a = Number(document.getElementById("num1").value); 
+        var b = Number(document.getElementById("num2").value); 
+        document.getElementById("result").value = a - b; 
+    } 
+    function add() { 
+        var a = Number(document.getElementById("num1").value); 
+        var b = Number(document.getElementById("num2").value); 
+        document.getElementById("result").value = a + b; 
+ 
+    } 
+    function avg() {  
+        var a = Number(document.getElementById("num1").value); 
+         var b = Number(document.getElementById("num2").value); 
+         document.getElementById("result").value = (a + b)/2; 
+    } 
+     
+</script> 
+</html>
+</body>
+</html>
